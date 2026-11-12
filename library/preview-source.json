@@ -1,0 +1,29 @@
+{
+  "authorArchiveSha256": "578b9abc0dd351629b8bccb99b6e49c3f63ad4621ef7653051b975a7a3f005ec",
+  "preview": {
+    "height": 540,
+    "sha256": "dde54adfff73e03d45958ccfb40ab78f3c63a6d1a80ce4f40c16c741cbcb0f75",
+    "sizeBytes": 166396,
+    "width": 960
+  },
+  "schemaVersion": 1,
+  "source": {
+    "archivePath": "overrides/kubejs/assets/kubejs/textures/quests/poolrooms_exit.png",
+    "height": 1080,
+    "references": [
+      "overrides/config/ftbquests/quests/chapters/chapter_3b.snbt"
+    ],
+    "sha256": "7672ddb65f2293db970cb8813513073ded644d87d3c33be9a7f2d71689e9e93b",
+    "sizeBytes": 1372524,
+    "width": 1920
+  },
+  "transformation": {
+    "background": "#121212",
+    "format": "JPEG",
+    "method": "Lanczos resize preserving the full image",
+    "optimize": true,
+    "pillowVersion": "12.3.0",
+    "quality": 92,
+    "subsampling": 0
+  }
+}
