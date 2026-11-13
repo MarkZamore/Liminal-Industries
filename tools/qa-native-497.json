@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "1.19.3",
+  "packCandidateRevision": "9a1ed9dffab2458324e6dcec1b9a011986b1040e",
+  "upstreamLockSha256": "78eae2d05e3995376559cd2d7c3fb8d037a4337ebc3f22112602286b8423a276",
+  "launcher": {
+    "releaseNumber": 497,
+    "candidateSourceRevision": "e45c6f5830c8aa4725b4190cf05462097d94b753",
+    "candidateAssemblySha256": "fbaff82c87cdb1f86841081238187c1a55dc50521523a0f7ce3d3d207e48446a"
+  },
+  "minecraftVersion": "1.20.1",
+  "loader": {
+    "type": "forge",
+    "version": "47.4.13"
+  },
+  "descriptorSha256": "e5db7c5704e6fb0d3d2a53ef7f433349ece6af38f973e92f427d2f6ff720c54a",
+  "steamComponentSha256": "3f397fc193f14d3c543b5ef9b4613bc149a21ca8e14bd93c39de3d1bc6f9553c",
+  "testAgentSha256": "c1f1d0fe4dd19df20fb4487a3ed380a07606c67d46a75ef1163be9bb76aa0422",
+  "nativeLibrarySha256": "42380f0424f8a0a9fb515c3a754b62f7fa3712bc81a12718899f32ddc4826fd9",
+  "nativeEventsSha256": "de0821a45b2e3ed7f4662d41698353a6c6a1272c0a73d7ad202f4d164bdbc146",
+  "nativeProofSha256": "affaddc0fe822f2049d73859f60edff78a17cea2c4ac6a3398152736890ef035",
+  "productionJavaArgumentFile": {
+    "used": true,
+    "originalCommandCharacters": 36846,
+    "finalCommandCharacters": 1044,
+    "removedAfterProcessExit": true
+  },
+  "nativeModCount": 154,
+  "loadedAuthorModCount": 151,
+  "windowTitles": [
+    {
+      "nativeWindow": true,
+      "actual": "Liminal Industries",
+      "phase": "startup",
+      "expected": "Liminal Industries",
+      "matches": true
+    },
+    {
+      "nativeWindow": true,
+      "actual": "Liminal Industries",
+      "phase": "world_before_steam",
+      "expected": "Liminal Industries",
+      "matches": true
+    },
+    {
+      "nativeWindow": true,
+      "actual": "Liminal Industries",
+      "phase": "world_after_steam",
+      "expected": "Liminal Industries",
+      "matches": true
+    }
+  ],
+  "checks": {
+    "world_reopened": {
+      "commands": false,
+      "gameMode": "SURVIVAL"
+    },
+    "pause_before_publish": {
+      "worldSettingsOrCheats": false,
+      "shareToLan": 1,
+      "nativeButtonCallback": true
+    },
+    "published": {
+      "settingsClosedOnPublication": true,
+      "nativeListener": true
+    },
+    "native_permissions": {
+      "syntheticGuest": true,
+      "checks": {
+        "savedAllowsCommands": false,
+        "hostBefore": false,
+        "guestBefore": false,
+        "guestAfter": false,
+        "savedSurvivalMode": true,
+        "hostAfter": false
+      },
+      "actualPlayerList": true
+    },
+    "pause_after_publish": {
+      "reports": true,
+      "shareToLanGone": true,
+      "worldSettingsOrCheats": false
+    },
+    "chat": {
+      "readyLines": 1,
+      "greenCopyableAddress": true,
+      "privateEndpointRecorded": false,
+      "nativeLocalHistory": true,
+      "localPortLines": 1,
+      "blueInviteAction": true,
+      "redCloseAction": true
+    },
+    "steam_lobby_metadata": {
+      "secondAccountDiscovery": "NOT RUN",
+      "matchesWorldName": true,
+      "displayFlag": true,
+      "actualSteamLobby": true,
+      "matchesLauncherPlayer": true
+    },
+    "world_saved": {
+      "levelDatSha256": "5321612ecfe71504d9ba5e1b9e36d4b9f5089d9945a594e3e0dfdb74174a7dbb",
+      "levelDatBytes": 171047
+    },
+    "complete": {
+      "guestConnection": "NOT RUN",
+      "nativeSteamHost": "PASS"
+    }
+  },
+  "nativeExitCode": 0,
+  "computerUse": false,
+  "twoSteamAccounts": "NOT RUN",
+  "publicInstall": "NOT RUN",
+  "inputLevelDatSha256": "c48c6d7bb6d25294d8f186a5a7dc4a61dfedef402573ea2606bb6edd32e9b430",
+  "postExitLevelDatSha256": "8b83d3d1dbe03ad611dc332007623b98cb8b7bd31b91f71833ff72e0093c30e4",
+  "agentSourceSha256": "040bfda6cd3db20c33c77b350a5c91d0ba25448f99e3fa2412d1fddc4f52111f",
+  "runnerSourceSha256": "a452f0e9533c43930c28ef1c1194ed50970b8b01df584cc5258310af137db050",
+  "logConfigurationSha256": "9e7b9918b6ede54f7393ed3d307e51a2edb032b98c12f069f5df976bcf940b89",
+  "selectedPackLogJvmPropertyCount": 1
+}
