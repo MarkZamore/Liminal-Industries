@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "launcherReleaseNumber": 494,
+  "launcherRevision": "3ec258af1343b25d670d6565e265e6b2c22c8a17",
+  "launcherExeSha256": "bb67baae177477254ca82d7931608fd12127b0d704eee046db8d808913e6dda4",
+  "launcherAssemblySha256": "372c5af3f15981aac818ea231b699179b11568f8e82043fc8eb0908a43a28b6c",
+  "probeSha256": "5aa121fae77484a1a979146179647a1525d1d7aa00f303f4da9e2d6132252ad1",
+  "probeEventsSha256": "7d0679d54dc03c17a1b2bfdc04fa301fa6746058d3f330de8e5a233a871f822e",
+  "nativeQaLibrarySha256": "1099ec3ea137df1ae5c77ba1b55a1ad49b03e0f250c723e32a0eb9206bb1f11e",
+  "upstreamLockSha256": "78eae2d05e3995376559cd2d7c3fb8d037a4337ebc3f22112602286b8423a276",
+  "descriptorSha256": "e5db7c5704e6fb0d3d2a53ef7f433349ece6af38f973e92f427d2f6ff720c54a",
+  "minecraftVersion": "1.20.1",
+  "loader": {
+    "Type": 1,
+    "Version": "47.4.13"
+  },
+  "javaArgumentFileUsed": true,
+  "nativeLoadedModCount": 154,
+  "loadedAuthorModCount": 151,
+  "computerUse": false,
+  "windowTitles": [
+    {
+      "matches": true,
+      "expected": "Liminal Industries",
+      "phase": "startup",
+      "actual": "Liminal Industries",
+      "nativeWindow": true
+    },
+    {
+      "matches": true,
+      "expected": "Liminal Industries",
+      "phase": "world_before_steam",
+      "actual": "Liminal Industries",
+      "nativeWindow": true
+    },
+    {
+      "matches": true,
+      "expected": "Liminal Industries",
+      "phase": "world_after_steam",
+      "actual": "Liminal Industries",
+      "nativeWindow": true
+    }
+  ],
+  "checks": {
+    "accessibility_onboarding_completed": {
+      "nativeLifecycle": true
+    },
+    "world_created": {
+      "gameMode": "SURVIVAL",
+      "commands": false
+    },
+    "pause_before_publish": {
+      "nativeButtonCallback": true,
+      "shareToLan": 1,
+      "worldSettingsOrCheats": false
+    },
+    "published": {
+      "nativeListener": true,
+      "settingsClosedOnPublication": true
+    },
+    "native_permissions": {
+      "actualPlayerList": true,
+      "checks": {
+        "savedAllowsCommands": false,
+        "hostAfter": false,
+        "savedSurvivalMode": true,
+        "guestAfter": false,
+        "guestBefore": false,
+        "hostBefore": false
+      },
+      "syntheticGuest": true
+    },
+    "pause_after_publish": {
+      "worldSettingsOrCheats": false,
+      "shareToLanGone": true,
+      "reports": true
+    },
+    "chat": {
+      "privateEndpointRecorded": false,
+      "greenCopyableAddress": true,
+      "readyLines": 1,
+      "redCloseAction": true,
+      "blueInviteAction": true,
+      "localPortLines": 1,
+      "nativeLocalHistory": true
+    },
+    "world_saved": {
+      "levelDatBytes": 169813,
+      "levelDatSha256": "50d12e00d6f70832e407674d9b9a8e5ca30bd4673e57710c8abaf2579742a2c2"
+    },
+    "complete": {
+      "nativeSteamHost": "PASS",
+      "guestConnection": "NOT RUN"
+    }
+  },
+  "sameWorldReopen": "NOT RUN",
+  "twoSteamAccounts": "NOT RUN",
+  "publicInstall": "NOT RUN"
+}

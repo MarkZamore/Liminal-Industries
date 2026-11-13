@@ -1,0 +1,190 @@
+{
+  "authorArchiveSha256": "578b9abc0dd351629b8bccb99b6e49c3f63ad4621ef7653051b975a7a3f005ec",
+  "authorDependenciesNotListedAsLoaded": {
+    "mixinextras": {
+      "reason": "Native Forge ModList has no such ID. Preserve all author JARs unchanged.",
+      "reviewedNestedCandidates": 18
+    },
+    "musketmod-1.5.2": {
+      "fileId": 5685510,
+      "isLoadedModDeclaration": true,
+      "name": "Musket Mod",
+      "path": "mods/create-musketmod-1.20.1-forge-1.5.2.jar",
+      "projectId": 1095481,
+      "reason": "The native mod ID points at the author-provided 1.5.4 JAR. Preserve both pinned JARs.",
+      "sha256": "60896bac8e375249979a38a3f8414be0849f5b2ededf02e5a2823d6ee0548e80",
+      "sizeBytes": 440118,
+      "version": "1.5.2",
+      "websiteUrl": "https://www.curseforge.com/minecraft/mc-mods/create-ewewukeks-muskets"
+    }
+  },
+  "individuallyVerified": {
+    "flywheel": {
+      "fileId": 6323270,
+      "jarJarCoordinate": {
+        "artifact": "flywheel-forge-1.20.1",
+        "group": "dev.engine-room.flywheel"
+      },
+      "name": "Flywheel",
+      "nestedPath": "META-INF/jarjar/flywheel-forge-1.20.1-1.0.2.jar",
+      "nestedSha256": "3a75e5f6605f9452ce4e2da8560cbf5de140e587d1e9152bb8bceb9ac77dcdd3",
+      "path": "mods/create-1.20.1-6.0.4.jar",
+      "projectId": 328085,
+      "publishedArtifact": {
+        "sameSha256": true,
+        "url": "https://maven.createmod.net/dev/engine-room/flywheel/flywheel-forge-1.20.1/1.0.2/flywheel-forge-1.20.1-1.0.2.jar"
+      },
+      "sha256": "56aed178aca3c466ec556c9b2dc43616f1a131eb30e70c61c0a094f6a60ac588",
+      "sizeBytes": 18463134,
+      "sourceNote": "Current Flywheel 1.x source, with exact nested SHA256 matching Create's Maven. Legacy project pages cover older releases.",
+      "sourceSha256": "56aed178aca3c466ec556c9b2dc43616f1a131eb30e70c61c0a094f6a60ac588",
+      "version": "1.0.2",
+      "websiteUrl": "https://github.com/Engine-Room/Flywheel"
+    },
+    "kotlinforforge": {
+      "fileId": 5402061,
+      "jarJarCoordinate": {
+        "artifact": "kffmod",
+        "group": "thedarkcolour"
+      },
+      "name": "Kotlin For Forge",
+      "nestedPath": "META-INF/jarjar/kffmod-4.11.0.jar",
+      "nestedSha256": "78bc484adb6fad9fdb7c2d44e4adefb6f53c31284f198c2017bf6840dfef8a95",
+      "path": "mods/kotlinforforge-4.11.0-all.jar",
+      "projectId": 351264,
+      "sha256": "ef988f86d170af499d147ea8a5c34c99dbd6d8f4a5ad236a4b43818dc4470a10",
+      "sizeBytes": 7193768,
+      "sourceNote": "Official CurseForge project 351264 publishes the exact parent KotlinForForge JAR.",
+      "sourceSha256": "ef988f86d170af499d147ea8a5c34c99dbd6d8f4a5ad236a4b43818dc4470a10",
+      "version": "4.11.0",
+      "websiteUrl": "https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge"
+    },
+    "kuma_api": {
+      "fileId": 6588893,
+      "jarJarCoordinate": {
+        "artifact": "kuma-api-forge",
+        "group": "net.blay09.mods"
+      },
+      "name": "KumaAPI",
+      "nestedPath": "META-INF/jarjar/kuma-api-forge-20.1.10+1.20.1.jar",
+      "nestedSha256": "221ede9453821c63faa7b13db7725482d7877d6b86bb36191b3b557569723a04",
+      "path": "mods/balm-forge-1.20.1-7.3.31-all.jar",
+      "projectId": 531761,
+      "publishedArtifact": {
+        "sameSha256": true,
+        "url": "https://maven.twelveiterations.com/repository/maven-public/net/blay09/mods/kuma-api-forge/20.1.10%2B1.20.1/kuma-api-forge-20.1.10%2B1.20.1.jar"
+      },
+      "sha256": "670c8a508d579edd458813a5e46577eb781a593b73b7ca8a5b6be9a39a363df2",
+      "sizeBytes": 594928,
+      "sourceNote": "Author repository redirect from nested metadata. Exact version on the author's Maven matches nested SHA256.",
+      "sourceSha256": "670c8a508d579edd458813a5e46577eb781a593b73b7ca8a5b6be9a39a363df2",
+      "version": "20.1.10",
+      "websiteUrl": "https://github.com/TwelveIterations/KumaAPI"
+    },
+    "mixinsquared": {
+      "fileId": 6482449,
+      "jarJarCoordinate": {
+        "artifact": "mixinsquared-forge",
+        "group": "com.github.bawnorton.mixinsquared"
+      },
+      "name": "MixinSquared",
+      "nestedPath": "META-INF/jarjar/mixinsquared-forge-0.2.0.jar",
+      "nestedSha256": "3504afea8cd0482cc9518fc2416eba3b03c12091b3d68277b8bffc03991eede8",
+      "path": "mods/alltheleaks-0.1.4-beta+1.20.1-forge.jar",
+      "projectId": 1091339,
+      "publishedArtifact": {
+        "sameSha256": true,
+        "url": "https://maven.bawnorton.com/releases/com/github/bawnorton/mixinsquared/mixinsquared-forge/0.2.0/mixinsquared-forge-0.2.0.jar"
+      },
+      "sha256": "2cb18f1d7ab35eb0c60898b7ae6cc7c66140705f4bbc7db9bbb2b16433c7b79b",
+      "sizeBytes": 523888,
+      "sourceNote": "Exact nested JarJar coordinate and author repository declared by the mod.",
+      "sourceSha256": "2cb18f1d7ab35eb0c60898b7ae6cc7c66140705f4bbc7db9bbb2b16433c7b79b",
+      "version": "0.2.0",
+      "websiteUrl": "https://github.com/Bawnorton/MixinSquared"
+    },
+    "musketmod": {
+      "fileId": 5805565,
+      "isLoadedModDeclaration": true,
+      "name": "Musket Mod",
+      "path": "mods/musketmod-1.20.1-forge-1.5.4.jar",
+      "projectId": 354562,
+      "sha256": "f5af730e079d9413a4811dbaaa01cab78e82723b62836b0892a4607dbfae5dec",
+      "sizeBytes": 448661,
+      "sourceSha256": "f5af730e079d9413a4811dbaaa01cab78e82723b62836b0892a4607dbfae5dec",
+      "version": "1.5.4",
+      "websiteUrl": "https://www.curseforge.com/minecraft/mc-mods/ewewukeks-musket-mod"
+    },
+    "ponder": {
+      "fileId": 6323270,
+      "jarJarCoordinate": {
+        "artifact": "Ponder-Forge-1.20.1",
+        "group": "net.createmod.ponder"
+      },
+      "name": "Ponder",
+      "nestedPath": "META-INF/jarjar/Ponder-Forge-1.20.1-1.0.52.jar",
+      "nestedSha256": "8d83eed530d408522e208e91a43367dca93997dc8ab2da48ace17d984c2c510a",
+      "path": "mods/create-1.20.1-6.0.4.jar",
+      "projectId": 328085,
+      "publishedArtifact": {
+        "sameSha256": true,
+        "url": "https://maven.createmod.net/net/createmod/ponder/Ponder-Forge-1.20.1/1.0.52/Ponder-Forge-1.20.1-1.0.52.jar"
+      },
+      "sha256": "56aed178aca3c466ec556c9b2dc43616f1a131eb30e70c61c0a094f6a60ac588",
+      "sizeBytes": 18463134,
+      "sourceNote": "Exact nested SHA256 matches Ponder at Create's official Maven. Create Ponder Frozen is a distinct project.",
+      "sourceSha256": "56aed178aca3c466ec556c9b2dc43616f1a131eb30e70c61c0a094f6a60ac588",
+      "version": "1.0.52",
+      "websiteUrl": "https://github.com/Creators-of-Create/Ponder"
+    },
+    "thermal": {
+      "fileId": 5443583,
+      "jarJarCoordinate": {
+        "artifact": "thermal_core",
+        "group": "com.teamcofh"
+      },
+      "name": "Thermal Series",
+      "nestedPath": "META-INF/jarjar/thermal_core-1.20.1-11.0.6.24.jar",
+      "nestedSha256": "c10f1ad221cb0719a6627c9ceb1d104f03631ba41bb401e10ec86fd21d7d96f7",
+      "path": "mods/thermal_foundation-1.20.1-11.0.6.70.jar",
+      "projectId": 222880,
+      "sha256": "8cb610abb3c835b47f9b4ec19be6a54104d1f61230b67a9d5bfd097c5ac45823",
+      "sizeBytes": 4549423,
+      "sourceNote": "Nested thermal_core is supplied by Thermal Foundation. The Team CoFH FAQ maps thermal directly to Thermal Foundation.",
+      "sourceSha256": "8cb610abb3c835b47f9b4ec19be6a54104d1f61230b67a9d5bfd097c5ac45823",
+      "version": "11.0.6",
+      "websiteUrl": "https://www.curseforge.com/minecraft/mc-mods/thermal-foundation"
+    }
+  },
+  "nativeEvidence": {
+    "authorModJarCount": 146,
+    "excludedIds": {
+      "e4steam": {
+        "nativeSourceFile": "e4steam-forge-mc1.18.2-1.20.2-v0.3.4-lanmc-native-ui.2.jar",
+        "version": "0.3.4"
+      },
+      "forge": {
+        "nativeSourceFile": "forge-1.20.1-47.4.13-universal.jar",
+        "version": "47.4.13"
+      },
+      "minecraft": {
+        "nativeSourceFile": "client-1.20.1-20230612.114412-srg.jar",
+        "version": "1.20.1"
+      }
+    },
+    "loadedAuthorModCount": 151,
+    "nativeModCount": 154,
+    "observedModListSha256": "9948de3edca1d6914c3df372649083829ae69c250ddf41892d489ccb096217e4",
+    "steamComponentSha256": "3f397fc193f14d3c543b5ef9b4613bc149a21ca8e14bd93c39de3d1bc6f9553c",
+    "summaryPath": "tools/qa-native-steam.json"
+  },
+  "officialCurseForgeProjectRecords": {
+    "directLoadedModCount": 144,
+    "normalizedCacheSha256": "0befeb5044cee745c2955aa7e29f6631414f9c5af236108b5d373f9c9871656e",
+    "projectCount": 146,
+    "projectEndpointTemplate": "https://api.modpacks.ch/public/curseforge/{projectId}"
+  },
+  "packVersion": "1.19.3",
+  "schemaVersion": 1,
+  "upstreamLockSha256": "78eae2d05e3995376559cd2d7c3fb8d037a4337ebc3f22112602286b8423a276"
+}
