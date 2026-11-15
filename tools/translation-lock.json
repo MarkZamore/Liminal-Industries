@@ -1,0 +1,62 @@
+{
+  "author": "North_Cat",
+  "baselineRevision": "5196743fb601f6604710a7c38e5bef9f83fcdef9",
+  "downloadUrl": "https://edge.forgecdn.net/files/9102/252/liminal-industries-russian-translation-0.2.0.jar",
+  "fileId": 9102252,
+  "license": "All Rights Reserved",
+  "licenseUrl": "https://www.curseforge.com/minecraft/mc-mods/liminal-industries-russian-translation/license",
+  "modId": "liminal_industries_ru",
+  "nativeQa": {
+    "books": {
+      "knownError": "GuideME could not load the icon ae2:creative_storage_cell on ae2:ae2-mechanics/bytes-and-types.md from liminal_industries_ru_baseline",
+      "statuses": {
+        "EXACT": 189
+      },
+      "translatedFields": 729
+    },
+    "events": [
+      {
+        "id": "o",
+        "kind": "profile",
+        "mode": "auto",
+        "reason": "null",
+        "utc": "2026-11-15T18:01:11.379033200Z",
+        "version": "1.19.3-original"
+      },
+      {
+        "descriptions": 112,
+        "kind": "runtime_quest_overlay",
+        "objects": 826,
+        "sampleTitle": "Поиски Кекимуруса",
+        "subtitles": 71,
+        "titles": 131,
+        "utc": "2026-11-15T18:01:45.875919400Z",
+        "visibleTitles": 131
+      },
+      {
+        "kind": "complete",
+        "runtimeTranslation": "PASS",
+        "utc": "2026-11-15T18:01:46.629041400Z"
+      }
+    ],
+    "forgeVersion": "47.4.13",
+    "ftbQuestsVersion": "2001.4.13",
+    "javaMajorVersion": 17,
+    "minecraftVersion": "1.20.1",
+    "profilePayloadHashesVerified": 1040,
+    "questFingerprintMatches": 9,
+    "verifiedEnglishExamples": {
+      "ftbquests.file.drop_book_on_death": "Drop FTB Quests Book on Death",
+      "gui.exposure.camera_attachments.change_skin": "Change Skin",
+      "inventorysorter.gui.middleClickSorting.tooltip": "Is the inventory sorting module enabled?"
+    },
+    "world": "Survival"
+  },
+  "path": "mods/liminal-industries-russian-translation-0.2.0.jar",
+  "projectId": 1628176,
+  "redistribution": "The release owner confirmed permission to redistribute this exact JAR through GitHub Releases on 2026-11-15.",
+  "schemaVersion": 1,
+  "sha256": "658e201d7d52c9d18c92301259471428bbed584ce4b8766b79a3cd826726c265",
+  "sizeBytes": 7211919,
+  "sourceUrl": "https://www.curseforge.com/minecraft/mc-mods/liminal-industries-russian-translation/files/9102252"
+}

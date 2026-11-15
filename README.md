@@ -24,3 +24,14 @@ python -B tools/PackData/CurseForge/release_overlay.py stage --pack-source Local
 ## Пресет управления
 
 [Раскладка, проверка конфликтов и публикация пресета](tools/keybinds/design.md).
+
+## Русская локализация
+
+В поставку включён клиентский мод [North_Cat 0.2.0](https://www.curseforge.com/minecraft/mc-mods/liminal-industries-russian-translation/files/9102252).
+В Minecraft выберите русский язык. Перевод квестов применяется в памяти.
+В интерфейсах сторонних модов встречаются английские строки.
+
+Точный JAR, источник, разрешение на перезалив и проверка на Forge
+зафиксированы в `tools/translation-lock.json`. В полном выпуске нужно
+сохранить этот JAR в поставке и подтвердить его SHA-256.
+Дельту к проверенному baseline публикует `.github/workflows/publish-translation.yml`.
