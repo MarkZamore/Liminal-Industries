@@ -20,3 +20,7 @@ python -B tools/PackData/CurseForge/release_overlay.py stage --pack-source Local
 Условия авторского источника — All Rights Reserved.
 
 Пользователь подтвердил наличие разрешения на перезалив. Публикация следует после проверки полного состава и нативной приёмки.
+
+## Пресет управления
+
+[Раскладка, проверка конфликтов и публикация пресета](tools/keybinds/design.md).

@@ -1,0 +1,24 @@
+name: Publish controls preset
+on:
+  push:
+    branches: [main]
+    paths: [launcher/controls-preset.txt]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pack-latest
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python -B tools/network_logging_policy.py verify --pack .
+      - run: python -B tools/keybinds/build_preset.py --check
+      - run: python -B tools/keybinds/check_preset.py
+      - run: python -B tools/keybinds/publish_preset.py
+        env:
+          GH_TOKEN: ${{ github.token }}
