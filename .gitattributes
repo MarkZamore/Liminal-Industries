@@ -8,3 +8,5 @@
 *.json text eol=lf
 /launcher/controls-preset.txt text eol=lf
 /tools/keybinds/registered-options.txt text eol=lf
+/tools/build_release.py text eol=lf
+/tools/multiplayer_warning.py text eol=lf

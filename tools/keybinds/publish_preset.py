@@ -8,9 +8,13 @@ import json
 from pathlib import Path
 import subprocess
 from tempfile import TemporaryDirectory
+import sys
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 from build_preset import PRESET, generate
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from multiplayer_warning import verify_release as verify_multiplayer_warning
 
 REPO = "MarkZamore/Liminal-Industries"
 RELEASE = f"repos/{REPO}/releases"
@@ -77,10 +81,22 @@ def stage(revision, assets):
         raise ValueError("Wrong baseline pack.")
     changes = command("git", "diff", "--name-only", old, revision).decode().splitlines()
     allowed = {".gitattributes", ".github/workflows/publish.yml", "README.md", "tools/qa-native-497.json", PRESET_PATH}
+    allowed.update({".github/workflows/publish-translation.yml", "tools/publish_translation.py",
+                    "tools/build_release.py", "tools/multiplayer_warning.py", "tools/test_multiplayer_warning.py"})
+    inventory_path = "library/loaded-mods.json"
+    if inventory_path in changes:
+        inventory = json.loads(command("git", "show", f"{old}:{inventory_path}"))
+        current = json.loads(command("git", "show", f"{revision}:{inventory_path}"))
+        lock = json.loads(command("git", "show", f"{revision}:tools/translation-lock.json"))
+        entry = {"path": lock["path"], "sha256": lock["sha256"], "sizeBytes": lock["sizeBytes"]}
+        inventory["sourceJars"][lock["path"]] = lock["sha256"]
+        if entry in manifest["files"] and current == inventory:
+            allowed.add(inventory_path)
     if PRESET_PATH not in changes or any(p not in allowed and not p.startswith("tools/keybinds/") for p in changes):
         raise ValueError("The preset publisher requires a launcher-only preset change relative to pack-latest.")
     for asset in (*manifest["assets"], manifest["library"]):
         check_asset(asset, assets[asset["name"]])
+    verify_multiplayer_warning(manifest, lambda asset: fetch(asset, assets))
     result = deepcopy(manifest)
     launcher = next(a for a in result["assets"] if "launcher/jvm-args.txt" in a["covers"])
     entries = unpack(fetch(launcher, assets), launcher["covers"])

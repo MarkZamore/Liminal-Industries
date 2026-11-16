@@ -18,6 +18,8 @@ sys.path.insert(0, str(TOOLS / "keybinds"))
 from publish_preset import (MANIFEST, RELEASE, REPO, api, asset_index, check_asset,
                             command, fetch, json_bytes, pack, pin, publish, tagged_revision, unpack)
 
+from multiplayer_warning import verify_release as verify_multiplayer_warning
+
 LOCK = "tools/translation-lock.json"
 
 
@@ -60,6 +62,7 @@ def plan(release, lock, revision, local_jar):
         raise ValueError(f"Unexpected source changes: {sorted(changed - allowed)}")
     for asset in (*baseline["assets"], baseline["library"]):
         check_asset(asset, assets[asset["name"]])
+    verify_multiplayer_warning(baseline, lambda asset: fetch(asset, assets))
     jar, mod = checked_jar(lock, local_jar)
     path = lock["path"]
     identifier = mod["modId"]
@@ -114,6 +117,7 @@ def verify_public(lock, revision):
         time.sleep(2 ** attempt)
     if manifest["revision"] != revision:
         raise ValueError("The public manifest is not from the expected revision.")
+    verify_multiplayer_warning(manifest, lambda asset: get(asset["name"]))
     files = {f["path"]: {k: f[k] for k in ("sha256", "sizeBytes")} for f in manifest["files"]}
     if files[lock["path"]] != {k: lock[k] for k in ("sha256", "sizeBytes")}:
         raise ValueError("Public manifest differs from the tested translation.")

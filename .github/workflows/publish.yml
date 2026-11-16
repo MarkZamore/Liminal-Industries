@@ -16,6 +16,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - run: python -B -m unittest discover -s tools -p test_multiplayer_warning.py
       - run: python -B tools/network_logging_policy.py verify --pack .
       - run: python -B tools/keybinds/build_preset.py --check
       - run: python -B tools/keybinds/check_preset.py

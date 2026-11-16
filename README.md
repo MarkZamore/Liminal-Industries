@@ -10,10 +10,29 @@
 Для подготовки текущего кандидата из корня LANMinecraft запустите:
 
 ```powershell
-python -B tools/PackData/CurseForge/release_overlay.py stage --pack-source LocalSources/Liminal-Industries --output $stage
+$pack = 'LocalSources/Liminal-Industries'
+python -B tools/PackData/CurseForge/release_overlay.py stage --locked --pack-source $pack --output $stage
+$revision = git -C $pack rev-parse HEAD
+python -B "$pack/tools/build_release.py" --launcher-source . --stage $stage --output $release --revision $revision
 ```
 
-`tools/overlay.json` сохраняет политику открытия мира через Steam. Для нового авторского выпуска снимите отдельную квитанцию через `prepare.py --client-only` и проверьте её командой `release_overlay.py review-update`. При изменении защищённого входа пересмотрите рецепт и закрепите новые точные байты. После нативной проверки сохраните полный `tools/upstream-lock.json` и выполните `release_overlay.py verify` по готовому манифесту.
+`tools/overlay.json` сохраняет политику открытия мира через Steam. Для нового авторского выпуска снимите отдельную квитанцию через `prepare.py --client-only` и проверьте её командой `release_overlay.py review-update`. При изменении защищённого входа пересмотрите рецепт и закрепите новые точные байты. После нативной проверки сохраните полный `tools/upstream-lock.json`. Сборщик этой
+сборки проверяет авторский слой штатным инструментом, затем добавляет
+пресет управления и закреплённый JAR локализации. `$stage` и `$release`
+должны находиться в одном временном каталоге задачи.
+
+## Предупреждение о сторонних серверах
+
+Перед упаковкой `tools/build_release.py` переносит `skipMultiplayerWarning:true`
+в `kubejs/config/defaultoptions.txt` свежего авторского слоя. Если автор убрал
+строку или весь шаблон, сборщик создаёт недостающую запись. Остальные строки
+шаблона сохраняются. Сборщик проверяет значение и SHA-256 файла внутри ZIP
+поставки. Штатные сценарии публикации пресета и перевода также проверяют
+настройку в публичной базовой ревизии.
+
+KubeJS использует этот шаблон при создании первого `options.txt`. Существующий
+личный файл остаётся под управлением игры. Ограничения аккаунта проверяются
+обычным меню Minecraft до перехода к списку серверов.
 
 ## Публикация
 
