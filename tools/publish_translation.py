@@ -80,7 +80,7 @@ def plan(release, lock, revision, local_jar):
     library = baseline["library"]
     entries = unpack(fetch(library, assets), ("library.json", "preview.jpg"))
     card = json.loads(entries["library.json"])
-    if card["revision"] != old or card["id"] != baseline["packId"] or any(m["id"] == identifier for m in card["mods"]):
+    if card["revision"] != old or card["id"] != baseline["packId"] or any(m["id"] == identifier for m in card["mods"] + card.get("technicalMods", [])):
         raise ValueError("Wrong baseline library or translation already present.")
     card["mods"].append({"id": identifier, "name": definition["name"], "version": definition["version"],
                          "isLoadedMod": True, "isLibrary": False, "parentId": None,
@@ -98,7 +98,7 @@ def plan(release, lock, revision, local_jar):
     baseline["assets"].sort(key=lambda a: a["name"])
     if sorted(path for item in baseline["assets"] for path in item["covers"]) != sorted(f["path"] for f in baseline["files"]):
         raise ValueError("Release assets do not cover the file inventory exactly once.")
-    baseline.update(revision=revision, modCount=sum(m["isLoadedMod"] for m in card["mods"]),
+    baseline.update(revision=revision, modCount=sum(m["isLoadedMod"] for m in card["mods"] + card.get("technicalMods", [])),
                     generatedAtUtc=command("git", "show", "-s", "--format=%cI", revision).decode().strip())
     return {asset_name: mod_data, library["name"]: library_data, MANIFEST: json_bytes(baseline)}
 

@@ -80,7 +80,7 @@ def build(launcher_source, stage, output, revision, translation):
         manifest = {
             "schemaVersion": 2, "packId": "minecraft-15", "revision": revision, "generatedAtUtc": generated,
             "minecraftVersion": author["pack"]["minecraftVersion"], "loader": author["pack"]["loader"],
-            "modCount": sum(mod["isLoadedMod"] for mod in card["mods"]),
+            "modCount": sum(mod["isLoadedMod"] for mod in card["mods"] + card.get("technicalMods", [])),
             "requiredLauncherFeatures": [prepare.REQUIRED_SHARE_FEATURE],
             "files": files, "assets": shared.build_assets(game, pending / "assets", payload), "library": library,
         }
