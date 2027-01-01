@@ -5,6 +5,7 @@ from hashlib import sha256
 from io import BytesIO
 import argparse
 import json
+import os
 from pathlib import Path
 import subprocess
 from tempfile import TemporaryDirectory
@@ -177,6 +178,24 @@ def publish(release, old, revision, content, temporary):
     api(f"{RELEASE}/{release['id']}", "-X", "PATCH", "-f", f"target_commitish={revision}")
 
 
+def preview_publisher(repository):
+    """Check local prerequisites before upload. CI verifies the catalog in a separate job."""
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        return lambda digest: None
+    override = os.environ.get("LANMINECRAFT_ROOT")
+    root = Path(override).resolve() if override else next(
+        (p.parent for p in Path(__file__).resolve().parents if p.name == "LocalSources"), None)
+    if root is None or not (root / "tools/catalog_previews.py").is_file():
+        raise RuntimeError("Set LANMINECRAFT_ROOT to the launcher checkout containing tools/catalog_previews.py")
+
+    def publish_preview(digest):
+        subprocess.run([sys.executable, "-B", str(root / "tools/catalog_previews.py"),
+                        "--publish", "--repo", repository.split("/")[-1],
+                        "--expected-sha256", digest], cwd=root, check=True)
+
+    return publish_preview
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--stage-only", type=Path)
@@ -191,8 +210,11 @@ def main():
         for name, data in content.items():
             (args.stage_only / name).write_bytes(data)
     else:
+        sync = preview_publisher(REPO)
+        digest = pin(content[MANIFEST])["sha256"]
         with TemporaryDirectory() as directory:
             publish(release, old, revision, content, Path(directory))
+        sync(digest)
     print(f"Preset {pin(PRESET.read_bytes())['sha256']} at {revision}.")
 
 

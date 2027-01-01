@@ -23,3 +23,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
       - run: python -B tools/publish_translation.py --verify-public
+
+  verify-catalog-preview:
+    needs: publish
+    permissions:
+      contents: read
+    uses: MarkZamore/LANMinecraft/.github/workflows/verify-pack-preview.yml@419115fcde79141fc20203957e192f8bc055d802

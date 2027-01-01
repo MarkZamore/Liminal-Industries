@@ -16,7 +16,7 @@ TOOLS = Path(__file__).resolve().parent
 ROOT = TOOLS.parent
 sys.path.insert(0, str(TOOLS / "keybinds"))
 from publish_preset import (MANIFEST, RELEASE, REPO, api, asset_index, check_asset,
-                            command, fetch, json_bytes, pack, pin, publish, tagged_revision, unpack)
+                            command, fetch, json_bytes, pack, pin, preview_publisher, publish, tagged_revision, unpack)
 
 from multiplayer_warning import verify_release as verify_multiplayer_warning
 
@@ -170,11 +170,14 @@ def main():
             (args.stage_only / name).write_bytes(data)
         print(f"Staged translation for {revision}.")
         return
+    sync = preview_publisher(REPO)
+    digest = pin(contents[MANIFEST])["sha256"]
     with TemporaryDirectory() as directory:
         publish(release, lock["baselineRevision"], revision, contents, Path(directory))
     notes = "\n\nДобавлен клиентский русификатор North_Cat 0.2.0 для Original. Выберите русский язык в Minecraft.\n"
     notes += f"Источник: {lock['sourceUrl']} · Условия: {lock['licenseUrl']}\n"
     api(f"{RELEASE}/{release['id']}", "-X", "PATCH", "-f", "body=" + release["body"] + notes)
+    sync(digest)
 
 
 if __name__ == "__main__":
